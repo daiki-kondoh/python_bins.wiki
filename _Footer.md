@@ -1,4 +1,5 @@
 ## category
+
 | NO. | name | content | 
 | --- | ---- | ------- | 
 | 1   | plot_compare_hist_data | 二つのデータを比較したhist図を出力| 
