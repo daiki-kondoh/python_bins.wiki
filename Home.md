@@ -7,3 +7,6 @@ Welcome to the python_bins wiki!
 | 2   | type_value | dfの各列の値のタイプとその内訳をdictにして返す| 
 | 3   | extract_str_data | 全ての値のtypeがstrである列を抽出する| 
 | 4   | extract_int_float_data | 全ての値のtypeがintあるいはfloatである列を抽出する| 
+| 5   | df_value_to_dummy | dicのkeyので指定した値をvalueに変換したdfを返す関数| 
+| 6   | value_to_dummy | dicのkeyので指定した値を変換する関数| 
+
