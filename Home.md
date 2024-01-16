@@ -23,8 +23,8 @@ Welcome to the python_bins wiki!
 
 | NO. | name | content | 
 | --- | ---- | ------- | 
-| 1   | kfold_score_RandomForestClassifier | | 
-| 2   | cul_importance | | 
+| 1   | kfold_score_RandomForestClassifier | RandomForestの分類予測をk-fold法で行い、その結果を返す関数| 
+| 2   | cul_importance | 指定した数の特徴量の重要度をソートしてdictで返す関数| 
 | 3   |  | | 
 | 4   | | | 
 
