@@ -10,3 +10,12 @@ Welcome to the python_bins wiki!
 | 5   | df_value_to_dummy | dicのkeyので指定した値をvalueに変換したdfを返す関数| 
 | 6   | value_to_dummy | dicのkeyので指定した値を変換する関数| 
 
+## category
+
+| NO. | name | content | 
+| --- | ---- | ------- | 
+| 1   | plot_compare_hist_data | 二つのデータを比較したhist図を出力| 
+| 2   | plot_compare_boxplot_data | 二つのデータを比較した箱ひげ図を出力| 
+| 3   | exe_KMeans | KMeansによる分類を実行する| 
+| 4   | | | 
+
