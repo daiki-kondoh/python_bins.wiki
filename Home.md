@@ -26,5 +26,6 @@ Welcome to the python_bins wiki!
 | 1   | kfold_score_RandomForestClassifier | RandomForestの分類予測をk-fold法で行い、その結果を返す関数| 
 | 2   | cul_importance | 指定した数の特徴量の重要度をソートしてdictで返す関数| 
 | 3   | print_confusion_matrix |モデルによる予測結果の混同行列を表示する | 
-| 4   | | | 
+| 4   |compare_pred | 予測結果と実際の結果を比較する| 
+| 5   |return_predict_true | 予測結果と実際の結果を返す| 
 
