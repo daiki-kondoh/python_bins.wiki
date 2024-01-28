@@ -9,6 +9,9 @@ Welcome to the python_bins wiki!
 | 4   | extract_int_float_data | 全ての値のtypeがintあるいはfloatである列を抽出する| 
 | 5   | df_value_to_dummy | dicのkeyので指定した値をvalueに変換したdfを返す関数| 
 | 6   | value_to_dummy | dicのkeyので指定した値を変換する関数| 
+| 7   | save_dict_to_json | dict型のデータをjsonファイルとして、カレントディレクトリに保存する| 
+| 8   | save_json | jsonデータをjsonファイルとしてカレントディレクトリに保存する| 
+| 9   | load_json | カレントディレクトリのjsonデータをdictデータとして読み込む| 
 
 ## category
 
